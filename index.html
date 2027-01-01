@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SN0W8ALL合同会社</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="公開情報と社内のデータを突き合わせ、次の打ち手を決める材料を出す。情報収集と分析の自動化、AIシステムの開発、映像制作。">
 <meta property="og:title" content="SN0W8ALL合同会社">
 <meta property="og:description" content="公開情報と社内のデータを突き合わせ、次の打ち手を決める材料を出す。情報収集と分析の自動化、AIシステムの開発、映像制作。">
@@ -30,7 +33,9 @@ p{color:var(--sub)}
 header{border-bottom:1px solid var(--ink)}
 header .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-block:8px}
 header a{text-decoration:none;line-height:44px;font-size:15px}
-header .logo{font-size:18px;font-weight:500}
+header .logo{display:flex;align-items:center;height:44px}
+header .logo svg{display:block;width:auto}
+@media(max-width:480px){header .in{column-gap:12px}header .logo svg{height:24px}header nav{gap:14px}}
 nav{display:flex;gap:22px}
 nav a:hover{text-decoration:underline}
 .hero{padding-block:clamp(36px,5vw,72px) clamp(32px,4vw,56px)}
@@ -42,7 +47,7 @@ nav a:hover{text-decoration:underline}
 .map .tall{display:none}
 @media(max-width:720px){.map .wide{display:none}.map .tall{display:block}}
 </style>
-<header><div class="in"><a class="logo" href="#top">SN0W8ALL</a>
+<header><div class="in"><a class="logo" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6289 1047" role="img" aria-label="SN0W8ALL" height="30"><g fill="#0b0b0c"><g transform="scale(2.8145) translate(-185 -181)"><path d="M185 279L370 181 474 235 185 387ZM474 357V457L291 553 194 505Z"/><path d="M330 311L474 357 330 433 185 387Z" fill="#9a9da1"/></g><path transform="translate(101 174)" d="M1246 710Q1159 710 1097 678Q1035 645 991 592L1070 519Q1106 564 1151 587Q1195 610 1252 610Q1319 610 1353 580Q1387 549 1387 499Q1387 472 1377 452Q1367 432 1343 419Q1319 406 1279 398L1217 387Q1149 374 1104 349Q1058 324 1035 284Q1012 243 1012 188Q1012 126 1042 81Q1072 36 1128 12Q1183 -12 1257 -12Q1336 -12 1394 16Q1452 43 1492 95L1413 165Q1386 130 1347 109Q1308 88 1250 88Q1190 88 1158 112Q1125 136 1125 182Q1125 211 1137 230Q1149 249 1174 261Q1198 273 1235 280L1297 293Q1367 306 1412 332Q1457 358 1479 398Q1500 437 1500 493Q1500 558 1470 606Q1440 655 1383 682Q1326 710 1246 710ZM2066 698 1838 313 1761 164H1758V316V698H1650V0H1777L2004 385L2081 534H2084V382V0H2192V698ZM2592 710Q2506 710 2450 667Q2393 624 2367 544Q2340 463 2340 349Q2340 235 2367 154Q2393 73 2450 30Q2506 -12 2592 -12Q2679 -12 2735 30Q2791 73 2818 154Q2844 235 2844 349Q2844 463 2818 544Q2791 624 2735 667Q2679 710 2592 710ZM2592 614Q2641 614 2670 588Q2698 563 2711 517Q2724 471 2724 410V288Q2724 227 2711 181Q2698 135 2670 110Q2641 84 2592 84Q2544 84 2515 110Q2486 135 2473 181Q2460 227 2460 288V410Q2460 471 2473 517Q2486 563 2515 588Q2544 614 2592 614ZM3222 698H3095L2930 0H3045L3116 336L3165 568H3168L3224 336L3307 0H3433L3515 336L3570 567H3573L3624 336L3697 0H3808L3636 698H3509L3420 337L3368 125H3366L3313 337ZM4146 710Q4066 710 4010 684Q3954 657 3925 611Q3896 565 3896 508Q3896 438 3934 396Q3973 353 4036 336V328Q3982 309 3950 268Q3917 227 3917 167Q3917 87 3977 38Q4037 -12 4146 -12Q4255 -12 4315 38Q4375 87 4375 167Q4375 227 4342 268Q4310 309 4256 328V336Q4319 353 4358 396Q4396 438 4396 508Q4396 565 4367 611Q4338 657 4282 684Q4227 710 4146 710ZM4146 619Q4209 619 4244 590Q4278 561 4278 509V489Q4278 438 4244 408Q4209 379 4146 379Q4083 379 4048 408Q4014 438 4014 489V509Q4014 561 4048 590Q4083 619 4146 619ZM4146 292Q4203 292 4234 266Q4265 240 4265 193V178Q4265 131 4234 105Q4203 79 4146 79Q4089 79 4058 105Q4027 131 4027 178V193Q4027 240 4058 266Q4089 292 4146 292ZM5098 698H4980L4919 509H4658L4596 698H4482L4720 0H4861ZM4891 412 4822 205 4790 104H4785L4753 205L4684 412ZM5617 698H5220V0H5333V598H5617ZM6144 698H5747V0H5860V598H6144Z"/></g></svg></a>
 <nav aria-label="ページ内"><a href="#service">事業</a><a href="#works">実績</a><a href="#company">企業情報</a></nav></div></header>
 <main id="top">
 <div class="in hero">
